@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Online Payment Simulation</h2>
+
+<div class="container">
+    <input type="number" id="amount" placeholder="Enter Amount">
+    <button onclick="makePayment()">Pay Now</button>
+    <p id="message"></p>
+</div>
+
+<h3>Transaction History</h3>
+<button onclick="loadTransactions()">Load Transactions</button>
+<ul id="transactionList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
